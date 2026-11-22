@@ -701,8 +701,10 @@ class FreeformWindow(
         bottomBarView = resourceHolder.getLayoutChildViewByTag(freeformLayout, "bottomBarView")
         val topBarMoveListener = MoveTouchListener(this)
         val maximizeListener = MaximizeClickListener(this)
+        var topBarLongPressed = false
         val topBarTapDetector = GestureDetector(context, object : GestureDetector.SimpleOnGestureListener() {
             override fun onLongPress(e: MotionEvent) {
+                topBarLongPressed = true
                 handler.post { handleHangUp() }
             }
         })
@@ -710,12 +712,13 @@ class FreeformWindow(
         var topBarDownX = 0f
         var topBarDownY = 0f
         var topBarDragging = false
-        topBarView.setOnTouchListener { v, event ->
+        val topBarTouch = View.OnTouchListener { v, event ->
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
                     topBarDownX = event.rawX
                     topBarDownY = event.rawY
                     topBarDragging = false
+                    topBarLongPressed = false
                 }
                 MotionEvent.ACTION_MOVE -> {
                     if (!topBarDragging && (kotlin.math.abs(event.rawX - topBarDownX) > topBarTouchSlop
@@ -729,10 +732,13 @@ class FreeformWindow(
                 }
             }
             if (!topBarDragging) topBarTapDetector.onTouchEvent(event)
-            val handled = topBarMoveListener.onTouch(v, event)
+            if (event.actionMasked != MotionEvent.ACTION_MOVE || topBarDragging) {
+                topBarMoveListener.onTouch(v, event)
+            }
             if (event.actionMasked == MotionEvent.ACTION_UP) snapToEdges()
-            handled
+            true
         }
+        topBarView.setOnTouchListener(topBarTouch)
 
         val optionsView = resourceHolder.getLayoutChildViewByTag<View>(freeformLayout, "optionsView")
         val optionsMenu = resourceHolder.getLayoutChildViewByTag<View>(freeformLayout, "optionsMenu")
@@ -756,6 +762,19 @@ class FreeformWindow(
         optionsMenuView = optionsMenu
         optionsScrimView = optionsScrim
         optionsView.setOnClickListener { toggleOptionsMenu() }
+        optionsView.setOnTouchListener { v, event ->
+            topBarTouch.onTouch(v, event)
+            when (event.actionMasked) {
+                MotionEvent.ACTION_DOWN -> v.isPressed = true
+                MotionEvent.ACTION_MOVE -> if (topBarDragging) v.isPressed = false
+                MotionEvent.ACTION_UP -> {
+                    v.isPressed = false
+                    if (!topBarDragging && !topBarLongPressed) v.performClick()
+                }
+                MotionEvent.ACTION_CANCEL -> v.isPressed = false
+            }
+            true
+        }
         optionsIcon = optionsView as? ImageView
         optionsIcon?.imageTintList = ColorStateList.valueOf(Color.WHITE)
         optionsScrim.setOnClickListener { hideOptionsMenu() }
