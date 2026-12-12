@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Լիաէկրան"</string>
     <string name="freeform_minimize">"Ծալել"</string>
     <string name="freeform_close">Փակել</string>
+    <string name="freeform_bubble">Փոքրացված ծրագիր</string>
 </resources>

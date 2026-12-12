@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Είστε βέβαιοι ότι θέλετε να διαγράψετε το μη καρφιτσωμένο ιστορικό προχείρου;</string>
     <string name="smart_clipboard_clear">Εκκαθάριση</string>
     <string name="smart_clipboard_missing_file">Λείπει το αρχείο</string>
+    <string name="sidebar_hide_on_gamespace_title">Απόκρυψη όταν είναι ενεργό το GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Αυτόματη απόκρυψη του ρυθμιστή πλευρικής γραμμής όταν εκτελείται παιχνίδι με το GameSpace</string>
 </resources>

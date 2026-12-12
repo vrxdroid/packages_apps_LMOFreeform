@@ -4,4 +4,5 @@
     <string name="freeform_minimize">"I-minimize"</string>
     <string name="freeform_fullscreen">Fullscreen</string>
     <string name="freeform_close">Isara</string>
+    <string name="freeform_bubble">Na-minimize na app</string>
 </resources>

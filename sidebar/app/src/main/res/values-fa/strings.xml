@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">آیا مطمئنید می‌خواهید تاریخچه کلیپ‌بورد سنجاق‌نشده پاک شود؟</string>
     <string name="smart_clipboard_clear">پاک کردن</string>
     <string name="smart_clipboard_missing_file">فایل پیدا نشد</string>
+    <string name="sidebar_hide_on_gamespace_title">مخفی کردن هنگام فعال بودن حالت بازی</string>
+    <string name="sidebar_hide_on_gamespace_summary">پنهان کردن خودکار اسلایدر نوار کناری هنگام اجرای بازی با فضای بازی</string>
 </resources>

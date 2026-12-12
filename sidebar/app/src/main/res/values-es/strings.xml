@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Borrar portapapeles</string>
     <string name="smart_clipboard_clear_message">¿Seguro que quieres borrar el historial del portapapeles no fijado?</string>
     <string name="smart_clipboard_missing_file">Archivo no encontrado</string>
+    <string name="sidebar_hide_on_gamespace_title">Ocultar cuando Espacio de Juegos está activo</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ocultar automáticamente el control deslizante de la barra lateral si se ejecuta un juego con Espacio de Juegos</string>
 </resources>

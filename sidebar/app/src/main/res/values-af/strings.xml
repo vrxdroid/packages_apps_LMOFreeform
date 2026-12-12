@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Is jy seker jy wil die ongespelde knipbordgeskiedenis uitvee?</string>
     <string name="smart_clipboard_clear">Maak skoon</string>
     <string name="smart_clipboard_missing_file">Lêer ontbreek</string>
+    <string name="sidebar_hide_on_gamespace_title">Versteek wanneer GameSpace aktief is</string>
+    <string name="sidebar_hide_on_gamespace_summary">Versteek outomaties die kantbalkskuiwer wanneer \'n speletjie met GameSpace loop</string>
 </resources>

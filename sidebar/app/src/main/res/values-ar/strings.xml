@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">هل أنت متأكد من مسح سجل الحافظة غير المثبّت؟</string>
     <string name="smart_clipboard_clear">مسح</string>
     <string name="smart_clipboard_missing_file">الملف مفقود</string>
+    <string name="sidebar_hide_on_gamespace_title">إخفاء عندما تكون GameSpace نشطة</string>
+    <string name="sidebar_hide_on_gamespace_summary">إخفاء شريط تمرير الشريط الجانبي تلقائياً عند تشغيل اللعبة مع GameSpace</string>
 </resources>

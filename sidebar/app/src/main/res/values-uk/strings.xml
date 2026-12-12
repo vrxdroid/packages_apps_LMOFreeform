@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Очистити історію буфера обміну без закріплених елементів?</string>
     <string name="smart_clipboard_clear">Очистити</string>
     <string name="smart_clipboard_missing_file">Файл відсутній</string>
+    <string name="sidebar_hide_on_gamespace_title">Приховувати коли GameSpace активний</string>
+    <string name="sidebar_hide_on_gamespace_summary">Автоматично приховувати бічну панель, коли гра запускається GameSpace</string>
 </resources>

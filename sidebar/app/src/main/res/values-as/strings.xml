@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">আপুনি নিশ্চিতভাৱে পিন নকৰা ক্লিপবৰ্ডৰ ইতিহাস মচিব বিচাৰেনে?</string>
     <string name="smart_clipboard_clear">পৰিষ্কাৰ কৰক</string>
     <string name="smart_clipboard_missing_file">ফাইল নাই</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace সক্ৰিয় হ\'লে লুকুৱাওক</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ৰে গেম চলি থাকোঁতে পাৰ্শ্ব স্লাইডাৰ স্বয়ংক্ৰিয়ভাৱে লুকুৱাওক</string>
 </resources>

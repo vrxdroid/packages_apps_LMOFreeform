@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Layar Penuh"</string>
     <string name="freeform_minimize">"Perkecil"</string>
     <string name="freeform_close">Tutup</string>
+    <string name="freeform_bubble">Aplikasi diminimalkan</string>
 </resources>

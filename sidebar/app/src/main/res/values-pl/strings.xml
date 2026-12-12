@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Czy na pewno chcesz wyczyścić historię nieprzypiętych elementów schowka?</string>
     <string name="smart_clipboard_clear">Wyczyść</string>
     <string name="smart_clipboard_missing_file">Brak pliku</string>
+    <string name="sidebar_hide_on_gamespace_title">Ukrywaj, kiedy przestrzeń gier jest aktywna</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automatycznie ukrywaj suwak paska bocznego, gdy gra jest uruchomiona z poziomu przestrzeni gier</string>
 </resources>

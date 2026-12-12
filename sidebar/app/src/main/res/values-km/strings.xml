@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">តើអ្នកប្រាកដថាចង់សម្អាតប្រវត្តិ clipboard ដែលមិនបានខ្ទាស់ឬ?</string>
     <string name="smart_clipboard_clear">សម្អាត</string>
     <string name="smart_clipboard_missing_file">ឯកសារបាត់</string>
+    <string name="sidebar_hide_on_gamespace_title">លាក់ខណៈពេល GameSpace សកម្ម</string>
+    <string name="sidebar_hide_on_gamespace_summary">លាក់ស្លាយឌីគ្រប់ខ្សែចំហៀងដោយស្វ័យប្រវត្តិ នៅពេលហ្គេមដំណើរការជាមួយ GameSpace</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">သေချာပြီလား၊ ပင်မလုပ်ထားသော clipboard မှတ်တမ်းကို ဖျက်ချင်တာ သေချာလား?</string>
     <string name="smart_clipboard_clear">ရှင်းရန်</string>
     <string name="smart_clipboard_missing_file">ဖိုင် မရှိပါ</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace အလုပ်လုပ်စဉ် ဖျောက်ထားရန်</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ဖြင့် ဂိမ်းလည်ပတ်နေချိန်တွင် အစွန်းဘောင်ကို အလိုအလျောက် ဖျောက်သည်</string>
 </resources>

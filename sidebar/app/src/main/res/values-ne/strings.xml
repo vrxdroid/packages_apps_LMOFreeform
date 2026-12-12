@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">के तपाईं पक्का हुनुहुन्छ कि अनपिन गरिएको क्लिपबोर्ड इतिहास मेटाउन चाहनुहुन्छ?</string>
     <string name="smart_clipboard_clear">खाली गर्नुहोस्</string>
     <string name="smart_clipboard_missing_file">फाइल भेटिएन</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace सक्रिय हुँदा लुकाउनुहोस्</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace सँग खेल चल्दा साइडबार स्लाइडर स्वचालित रूपमा लुकाउनुहोस्</string>
 </resources>

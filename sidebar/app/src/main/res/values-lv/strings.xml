@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Vai tiešām vēlaties notīrīt nepiespraustās starpliktuves vēsturi?</string>
     <string name="smart_clipboard_clear">Notīrīt</string>
     <string name="smart_clipboard_missing_file">Fails nav atrasts</string>
+    <string name="sidebar_hide_on_gamespace_title">Paslēpt, kad aktīvs GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automātiski paslēpt sānjoslas slīdni, kad spēle darbojas ar GameSpace</string>
 </resources>

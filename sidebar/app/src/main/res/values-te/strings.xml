@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">పిన్ చేయని క్లిప్‌బోర్డ్ చరిత్రను క్లియర్ చేయాలని మీరు ఖచ్చితంగా అనుకుంటున్నారా?</string>
     <string name="smart_clipboard_clear">క్లియర్</string>
     <string name="smart_clipboard_missing_file">ఫైల్ లేదు</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace యాక్టివ్‌గా ఉన్నప్పుడు దాచు</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpaceతో ఆట నడుస్తున్నప్పుడు సైడ్‌బార్ స్లయిడర్‌ను స్వయంచాలకంగా దాచు</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Bạn có chắc muốn xóa lịch sử bộ nhớ đệm chưa được ghim không?</string>
     <string name="smart_clipboard_clear">Xoá</string>
     <string name="smart_clipboard_missing_file">Thiếu tệp</string>
+    <string name="sidebar_hide_on_gamespace_title">Ẩn khi không gian trò chơi đang hoạt động</string>
+    <string name="sidebar_hide_on_gamespace_summary">Tự động ẩn thanh trượt ở cạnh khi trò chơi đang chạy với không gian trò chơi</string>
 </resources>

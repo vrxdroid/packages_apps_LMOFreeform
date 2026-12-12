@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ਕੀ ਤੁਸੀਂ ਪਿੰਨ ਨਾ ਕੀਤੀ ਕਲਿੱਪਬੋਰਡ ਹਿਸਟਰੀ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
     <string name="smart_clipboard_clear">ਸਾਫ਼ ਕਰੋ</string>
     <string name="smart_clipboard_missing_file">ਫਾਈਲ ਗੁੰਮ ਹੈ</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace ਚੱਲਣ ਵੇਲੇ ਲੁਕਾਓ</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ਨਾਲ ਗੇਮ ਚੱਲਣ ਵੇਲੇ ਸਾਈਡਬਾਰ ਸਲਾਈਡਰ ਆਪਣੇ ਆਪ ਲੁਕਾਓ</string>
 </resources>

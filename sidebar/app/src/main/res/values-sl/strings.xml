@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Ali ste prepričani, da želite počistiti nepripeto zgodovino odložišča?</string>
     <string name="smart_clipboard_clear">Počisti</string>
     <string name="smart_clipboard_missing_file">Datoteka manjka</string>
+    <string name="sidebar_hide_on_gamespace_title">Skrij, ko je GameSpace aktiven</string>
+    <string name="sidebar_hide_on_gamespace_summary">Samodejno skrij drsnik robnega zavihka, ko se igra zažene z GameSpace</string>
 </resources>

@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Koko näyttö"</string>
     <string name="freeform_minimize">"Pienennä"</string>
     <string name="freeform_close">Sulje</string>
+    <string name="freeform_bubble">Pienennetty sovellus</string>
 </resources>

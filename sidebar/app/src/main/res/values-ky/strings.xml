@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Бекитилбеген алмаш буфер тарыхын тазалагыңыз келеремби?</string>
     <string name="smart_clipboard_clear">Тазалоо</string>
     <string name="smart_clipboard_missing_file">Файл жок</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace иштеп турганда жашыруу</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace менен оюн иштеп жатканда капталдагы сыдыргычты автоматтык түрдө жашыруу</string>
 </resources>

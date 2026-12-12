@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ნამდვილად გსურთ დაუმაგრებელი ბუფერის ისტორიის გასუფთავება?</string>
     <string name="smart_clipboard_clear">გასუფთავება</string>
     <string name="smart_clipboard_missing_file">ფაილი აღარ არის</string>
+    <string name="sidebar_hide_on_gamespace_title">დამალვა, როცა GameSpace აქტიურია</string>
+    <string name="sidebar_hide_on_gamespace_summary">ავტომატურად მალავს გვერდით ზოლს, როცა თამაში GameSpace-ით მუშაობს</string>
 </resources>

@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"تمام‌صفحه"</string>
     <string name="freeform_minimize">"کوچک کردن"</string>
     <string name="freeform_close">بستن</string>
+    <string name="freeform_bubble">برنامه کوچک‌شده</string>
 </resources>

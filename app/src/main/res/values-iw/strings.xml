@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"מסך מלא"</string>
     <string name="freeform_minimize">"ברמה מינימלית"</string>
     <string name="freeform_close">סגור</string>
+    <string name="freeform_bubble">אפליקציה ממוזערת</string>
 </resources>

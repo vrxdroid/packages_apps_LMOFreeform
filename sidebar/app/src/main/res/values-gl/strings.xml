@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Seguro que queres borrar o historial do portapapeis non fixado?</string>
     <string name="smart_clipboard_clear">Limpar</string>
     <string name="smart_clipboard_missing_file">Falta o ficheiro</string>
+    <string name="sidebar_hide_on_gamespace_title">Ocultar cando GameSpace estea activo</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ocultar automaticamente o control deslizante da barra lateral cando hai un xogo en marcha con GameSpace</string>
 </resources>

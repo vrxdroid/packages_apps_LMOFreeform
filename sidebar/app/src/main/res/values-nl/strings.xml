@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Weet je zeker dat je de niet-vastgezette klembordgeschiedenis wilt wissen?</string>
     <string name="smart_clipboard_clear">Wissen</string>
     <string name="smart_clipboard_missing_file">Bestand ontbreekt</string>
+    <string name="sidebar_hide_on_gamespace_title">Verbergen wanneer GameSpace actief is</string>
+    <string name="sidebar_hide_on_gamespace_summary">Verberg de zijbalkschuif automatisch wanneer een game draait met GameSpace</string>
 </resources>

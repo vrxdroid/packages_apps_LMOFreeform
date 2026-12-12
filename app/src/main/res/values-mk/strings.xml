@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Цел екран"</string>
     <string name="freeform_minimize">"Минимизирај"</string>
     <string name="freeform_close">Затвори</string>
+    <string name="freeform_bubble">Минимизирана апликација</string>
 </resources>

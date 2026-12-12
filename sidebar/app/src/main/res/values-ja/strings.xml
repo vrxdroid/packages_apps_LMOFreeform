@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ピン留めされていないクリップボード履歴を消去しますか？</string>
     <string name="smart_clipboard_clear">クリア</string>
     <string name="smart_clipboard_missing_file">ファイルが見つかりません</string>
+    <string name="sidebar_hide_on_gamespace_title">ゲームスペースがアクティブなときに非表示</string>
+    <string name="sidebar_hide_on_gamespace_summary">ゲームスペースでゲームを実行しているときにサイドバーのスライダーを自動的に非表示にします</string>
 </resources>

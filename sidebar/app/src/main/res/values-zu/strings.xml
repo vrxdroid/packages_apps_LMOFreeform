@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Uqinisekile ukuthi ufuna ukusula umlando we-clipboard ongabopheki?</string>
     <string name="smart_clipboard_clear">Sula</string>
     <string name="smart_clipboard_missing_file">Ifayela alikho</string>
+    <string name="sidebar_hide_on_gamespace_title">Fihla uma i-GameSpace isebenza</string>
+    <string name="sidebar_hide_on_gamespace_summary">Fihla ngokuzenzakalelayo isilayidi sohlangothi lapho umdlalo usebenza nge-GameSpace</string>
 </resources>

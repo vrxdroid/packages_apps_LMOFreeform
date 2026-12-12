@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Toàn màn hình"</string>
     <string name="freeform_minimize">"Thu nhỏ"</string>
     <string name="freeform_close">Đóng</string>
+    <string name="freeform_bubble">Ứng dụng thu nhỏ</string>
 </resources>

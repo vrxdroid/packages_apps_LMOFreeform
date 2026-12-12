@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"फ़ुलस्क्रीन"</string>
     <string name="freeform_minimize">"छोटा करें"</string>
     <string name="freeform_close">बंद करें</string>
+    <string name="freeform_bubble">छोटा किया गया ऐप</string>
 </resources>

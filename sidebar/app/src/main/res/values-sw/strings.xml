@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Una uhakika unataka kufuta historia ya ubao wa kunakili isiyobandikwa?</string>
     <string name="smart_clipboard_clear">Futa</string>
     <string name="smart_clipboard_missing_file">Faili haipo</string>
+    <string name="sidebar_hide_on_gamespace_title">Ficha GameSpace ikiwa inafanya kazi</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ficha kitelezi cha upande kiotomatiki mchezo unapoendeshwa kwa GameSpace</string>
 </resources>

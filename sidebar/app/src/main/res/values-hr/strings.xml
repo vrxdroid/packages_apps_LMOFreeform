@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Jeste li sigurni da želite obrisati neprikvačenu povijest međuspremnika?</string>
     <string name="smart_clipboard_clear">Očisti</string>
     <string name="smart_clipboard_missing_file">Datoteka nedostaje</string>
+    <string name="sidebar_hide_on_gamespace_title">Sakrij dok je GameSpace aktivan</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automatski sakrij klizač bočne trake dok se igra pokreće s GameSpaceom</string>
 </resources>

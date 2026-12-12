@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Sigurado ka bang gusto mong i-clear ang kasaysayan ng clipboard na hindi naka-pin?</string>
     <string name="smart_clipboard_clear">Burahin</string>
     <string name="smart_clipboard_missing_file">Nawawala ang file</string>
+    <string name="sidebar_hide_on_gamespace_title">Itago kapag aktibo ang GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Awtomatikong itago ang sidebar slider kapag may tumatakbong laro sa GameSpace</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Vider le presse-papiers</string>
     <string name="smart_clipboard_clear_message">Voulez-vous vraiment vider l\'historique du presse-papiers non épinglé ?</string>
     <string name="smart_clipboard_missing_file">Fichier introuvable</string>
+    <string name="sidebar_hide_on_gamespace_title">Cacher lorsque GameSpace est actif</string>
+    <string name="sidebar_hide_on_gamespace_summary">Masquer automatiquement le curseur de la barre latérale lorsqu\'une partie est en cours d\'exécution avec GameSpace</string>
 </resources>

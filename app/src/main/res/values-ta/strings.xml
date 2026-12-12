@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"முழுத்திரை"</string>
     <string name="freeform_minimize">"சிறிதாக்கு"</string>
     <string name="freeform_close">மூடு</string>
+    <string name="freeform_bubble">சிறிதாக்கப்பட்ட ஆப்</string>
 </resources>

@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"फुल स्क्रिन"</string>
     <string name="freeform_minimize">"सानो बनाउनुहोस्"</string>
     <string name="freeform_close">बन्द गर्नुहोस्</string>
+    <string name="freeform_bubble">सानो गरिएको एप</string>
 </resources>

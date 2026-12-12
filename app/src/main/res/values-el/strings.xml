@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Πλήρης οθόνη"</string>
     <string name="freeform_minimize">"Ελαχιστοποίηση"</string>
     <string name="freeform_close">Κλείσιμο</string>
+    <string name="freeform_bubble">Ελαχιστοποιημένη εφαρμογή</string>
 </resources>

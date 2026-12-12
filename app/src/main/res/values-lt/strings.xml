@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Visas ekranas"</string>
     <string name="freeform_minimize">"Sumažinti"</string>
     <string name="freeform_close">Uždaryti</string>
+    <string name="freeform_bubble">Sumažinta programa</string>
 </resources>

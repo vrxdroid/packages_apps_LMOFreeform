@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບປະຫວັດຄລິບບອດທີ່ບໍ່ໄດ້ປັກໝຸດ?</string>
     <string name="smart_clipboard_clear">ລ້າງ</string>
     <string name="smart_clipboard_missing_file">ໄຟລ໌ຫາຍໄປ</string>
+    <string name="sidebar_hide_on_gamespace_title">ເຊື່ອງເມື່ອ GameSpace ເຮັດວຽກ</string>
+    <string name="sidebar_hide_on_gamespace_summary">ເຊື່ອງຕົວເລື່ອນແຖບຂ້າງອັດຕະໂນມັດເມື່ອມີເກມເຮັດວຽກດ້ວຍ GameSpace</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Бэхлээгүй клипборд түүхийг цэвэрлэхдээ итгэлтэй байна уу?</string>
     <string name="smart_clipboard_clear">Цэвэрлэх</string>
     <string name="smart_clipboard_missing_file">Файл алга</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace идэвхтэй үед нуух</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace-ээр тоглоом ажиллаж байх үед хажуугийн гулсуурыг автоматаар нуух</string>
 </resources>

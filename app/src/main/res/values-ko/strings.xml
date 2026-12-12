@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"전체 화면"</string>
     <string name="freeform_minimize">"최소화"</string>
     <string name="freeform_close">닫기</string>
+    <string name="freeform_bubble">최소화된 앱</string>
 </resources>

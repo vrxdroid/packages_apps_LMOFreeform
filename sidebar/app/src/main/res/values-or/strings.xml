@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ଆପଣ ନିଶ୍ଚିତ ଯେ ଅନପିନ ହୋଇଥିବା କ୍ଲିପବୋର୍ଡ ଇତିହାସ ସଫା କରିବାକୁ ଚାହୁଁଛନ୍ତି?</string>
     <string name="smart_clipboard_clear">ସଫା କରନ୍ତୁ</string>
     <string name="smart_clipboard_missing_file">ଫାଇଲ ଅନୁପସ୍ଥିତ</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace ସକ୍ରିୟ ଥିବାବେଳେ ଲୁଚାନ୍ତୁ</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ସହ ଗେମ୍ ଚାଲୁ ଥିବାବେଳେ ସାଇଡବାର ସ୍ଲାଇଡର ସ୍ୱୟଂଚାଳିତ ଭାବେ ଲୁଚାନ୍ତୁ</string>
 </resources>

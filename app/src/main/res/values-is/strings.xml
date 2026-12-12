@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Allur skjárinn"</string>
     <string name="freeform_minimize">"Minnka"</string>
     <string name="freeform_close">Loka</string>
+    <string name="freeform_bubble">Lágmarkað forrit</string>
 </resources>

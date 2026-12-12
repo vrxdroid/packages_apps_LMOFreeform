@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"ເຕັມຈໍ"</string>
     <string name="freeform_minimize">"ຫຍໍ້ລົງ"</string>
     <string name="freeform_close">ປິດ</string>
+    <string name="freeform_bubble">ແອັບທີ່ຫຍໍ້ລົງ</string>
 </resources>

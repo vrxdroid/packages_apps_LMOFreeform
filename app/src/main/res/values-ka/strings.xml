@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"სრულ ეკრანზე"</string>
     <string name="freeform_minimize">"ჩაკეცვა"</string>
     <string name="freeform_close">დახურვა</string>
+    <string name="freeform_bubble">მინიმიზებული აპი</string>
 </resources>

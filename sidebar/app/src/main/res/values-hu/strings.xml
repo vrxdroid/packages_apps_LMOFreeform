@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Biztosan törölni szeretnéd a nem rögzített vágólap-előzményeket?</string>
     <string name="smart_clipboard_clear">Törlés</string>
     <string name="smart_clipboard_missing_file">Fájl hiányzik</string>
+    <string name="sidebar_hide_on_gamespace_title">Elrejtés, ha a GameSpace aktív</string>
+    <string name="sidebar_hide_on_gamespace_summary">Az oldalsáv csúszkájának automatikus elrejtése a játék GameSpace-el való futása közben</string>
 </resources>

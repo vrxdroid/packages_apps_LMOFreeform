@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Volledig scherm"</string>
     <string name="freeform_minimize">"Minimaliseren"</string>
     <string name="freeform_close">Sluiten</string>
+    <string name="freeform_bubble">Geminimaliseerde app</string>
 </resources>

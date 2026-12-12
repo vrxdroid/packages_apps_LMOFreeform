@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Adakah anda pasti mahu mengosongkan sejarah papan keratan yang tidak disemat?</string>
     <string name="smart_clipboard_clear">Kosongkan</string>
     <string name="smart_clipboard_missing_file">Fail hilang</string>
+    <string name="sidebar_hide_on_gamespace_title">Sembunyikan apabila GameSpace aktif</string>
+    <string name="sidebar_hide_on_gamespace_summary">Sembunyikan secara automatik peluncur bar sisi apabila permainan dijalankan dengan GameSpace</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Haluatko varmasti tyhjentää irrottamattomat leikepöydän kohteet?</string>
     <string name="smart_clipboard_clear">Tyhjennä</string>
     <string name="smart_clipboard_missing_file">Tiedosto puuttuu</string>
+    <string name="sidebar_hide_on_gamespace_title">Piilota, kun GameSpace on aktiivinen</string>
+    <string name="sidebar_hide_on_gamespace_summary">Piilota sivupalkin liukusäädin automaattisesti, kun peli on käynnissä GameSpacen kanssa</string>
 </resources>

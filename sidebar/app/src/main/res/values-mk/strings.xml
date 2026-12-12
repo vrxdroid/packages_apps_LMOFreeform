@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Дали сте сигурни дека сакате да ја исчистите историјата на клипборд без закачени ставки?</string>
     <string name="smart_clipboard_clear">Исчисти</string>
     <string name="smart_clipboard_missing_file">Датотеката недостасува</string>
+    <string name="sidebar_hide_on_gamespace_title">Сокриј додека GameSpace е активен</string>
+    <string name="sidebar_hide_on_gamespace_summary">Автоматски сокриј го лизгачот на страната кога игра работи со GameSpace</string>
 </resources>

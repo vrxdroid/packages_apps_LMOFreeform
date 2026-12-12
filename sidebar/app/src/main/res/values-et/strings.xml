@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Kas oled kindel, et soovid tühjendada kinnitamata lõikelaua ajaloo?</string>
     <string name="smart_clipboard_clear">Tühjenda</string>
     <string name="smart_clipboard_missing_file">Fail puudub</string>
+    <string name="sidebar_hide_on_gamespace_title">Peida, kui GameSpace on aktiivne</string>
+    <string name="sidebar_hide_on_gamespace_summary">Peida külgriba liugur automaatselt, kui mäng töötab GameSpace\'iga</string>
 </resources>

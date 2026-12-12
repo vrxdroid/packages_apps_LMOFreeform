@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">പിൻ ചെയ്യാത്ത ക്ലിപ്പ്ബോർഡ് ചരിത്രം മായ്ക്കണമെന്ന് ഉറപ്പാണോ?</string>
     <string name="smart_clipboard_clear">മായ്ക്കുക</string>
     <string name="smart_clipboard_missing_file">ഫയൽ കാണുന്നില്ല</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace സജീവമായിരിക്കുമ്പോൾ മറയ്ക്കുക</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ഉപയോഗിച്ച് ഗെയിം പ്രവർത്തിക്കുമ്പോൾ സൈഡ്ബാർ സ്ലൈഡർ സ്വയം മറയ്ക്കുക</string>
 </resources>

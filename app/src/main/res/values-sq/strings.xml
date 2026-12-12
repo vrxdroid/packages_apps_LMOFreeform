@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Ekrani i plotë"</string>
     <string name="freeform_minimize">"Minimizo"</string>
     <string name="freeform_close">Mbyll</string>
+    <string name="freeform_bubble">Aplikacion i minimizuar</string>
 </resources>

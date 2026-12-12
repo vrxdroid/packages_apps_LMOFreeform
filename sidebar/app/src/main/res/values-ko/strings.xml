@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">고정되지 않은 클립보드 기록을 지우시겠습니까?</string>
     <string name="smart_clipboard_clear">지우기</string>
     <string name="smart_clipboard_missing_file">파일 없음</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace 실행 중 숨기기</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace로 게임을 실행하면 사이드바 슬라이더를 자동으로 숨깁니다</string>
 </resources>

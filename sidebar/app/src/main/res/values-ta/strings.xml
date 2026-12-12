@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">பின் செய்யப்படாத கிளிப்போர்டு வரலாற்றை அழிக்க விரும்புகிறீர்களா?</string>
     <string name="smart_clipboard_clear">அழி</string>
     <string name="smart_clipboard_missing_file">கோப்பு காணவில்லை</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace செயலில் இருக்கும்போது மறை</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace மூலம் விளையாட்டு இயங்கும்போது பக்கவாட்டுப் பட்டியை தானாக மறை</string>
 </resources>

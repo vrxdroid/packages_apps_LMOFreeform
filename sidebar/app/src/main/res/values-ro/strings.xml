@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Sigur vrei să golești istoricul clipboardului, fără elementele fixate?</string>
     <string name="smart_clipboard_clear">Golește</string>
     <string name="smart_clipboard_missing_file">Fișier lipsă</string>
+    <string name="sidebar_hide_on_gamespace_title">Ascunde când GameSpace este activ</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ascunde automat glisorul barei laterale atunci când un joc rulează cu GameSpace</string>
 </resources>

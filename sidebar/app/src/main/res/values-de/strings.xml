@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Zwischenablage leeren</string>
     <string name="smart_clipboard_clear_message">Möchtest du den Verlauf der nicht angehefteten Zwischenablage wirklich leeren?</string>
     <string name="smart_clipboard_missing_file">Datei fehlt</string>
+    <string name="sidebar_hide_on_gamespace_title">Verstecken, wenn GameSpace aktiv ist</string>
+    <string name="sidebar_hide_on_gamespace_summary">Sidebar Slider automatisch ausblenden, wenn ein Spiel mit GameSpace läuft</string>
 </resources>

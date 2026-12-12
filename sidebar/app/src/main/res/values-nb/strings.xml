@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Er du sikker på at du vil tømme den ufestede utklippstavlehistorikken?</string>
     <string name="smart_clipboard_clear">Tøm</string>
     <string name="smart_clipboard_missing_file">Fil mangler</string>
+    <string name="sidebar_hide_on_gamespace_title">Skjul når GameSpace er aktiv</string>
+    <string name="sidebar_hide_on_gamespace_summary">Skjul sidestolpens glidebryter automatisk når et spill kjører med GameSpace</string>
 </resources>

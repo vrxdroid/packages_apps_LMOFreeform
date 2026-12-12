@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"ملء الشاشة"</string>
     <string name="freeform_minimize">"تصغير"</string>
     <string name="freeform_close">إغلاق</string>
+    <string name="freeform_bubble">التطبيق المصغّر</string>
 </resources>

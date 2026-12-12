@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Volskerm"</string>
     <string name="freeform_minimize">"Minimeer"</string>
     <string name="freeform_close">Sluit</string>
+    <string name="freeform_bubble">Geminimeerde program</string>
 </resources>

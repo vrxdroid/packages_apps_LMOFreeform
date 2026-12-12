@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Segur que vols esborrar l\'historial del portapapers que no està fixat?</string>
     <string name="smart_clipboard_clear">Esborra</string>
     <string name="smart_clipboard_missing_file">Falta el fitxer</string>
+    <string name="sidebar_hide_on_gamespace_title">Amaga quan GameSpace està actiu</string>
+    <string name="sidebar_hide_on_gamespace_summary">Amaga automàticament el control lliscant de la barra lateral quan s\'executa un joc amb GameSpace</string>
 </resources>

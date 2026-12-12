@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">בטוח שברצונך לנקות את היסטוריית הלוח שאינה מוצמדת?</string>
     <string name="smart_clipboard_clear">נקה</string>
     <string name="smart_clipboard_missing_file">הקובץ חסר</string>
+    <string name="sidebar_hide_on_gamespace_title">הסתר כש-GameSpace פעיל</string>
+    <string name="sidebar_hide_on_gamespace_summary">הסתר אוטומטית את המחוון של הסרגל הצדדי כשמשחק פועל עם GameSpace</string>
 </resources>

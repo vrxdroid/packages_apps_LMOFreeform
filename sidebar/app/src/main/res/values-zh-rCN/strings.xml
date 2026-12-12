@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">清除剪贴板</string>
     <string name="smart_clipboard_clear_message">确定要清除未置顶的剪贴板历史记录吗？</string>
     <string name="smart_clipboard_missing_file">文件缺失</string>
+    <string name="sidebar_hide_on_gamespace_title">当游戏空间启用时隐藏</string>
+    <string name="sidebar_hide_on_gamespace_summary">使用游戏空间并在游戏运行时自动隐藏侧边栏滑块</string>
 </resources>

@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"مکمل اسکرین"</string>
     <string name="freeform_minimize">"کم کریں"</string>
     <string name="freeform_close">بند کریں</string>
+    <string name="freeform_bubble">کم سے کم کی گئی ایپ</string>
 </resources>

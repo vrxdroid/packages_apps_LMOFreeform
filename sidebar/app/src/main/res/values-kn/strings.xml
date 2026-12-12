@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ಪಿನ್ ಮಾಡದ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಇತಿಹಾಸವನ್ನು ತೆರವುಗೊಳಿಸಲು ನೀವು ಖಚಿತವೇ?</string>
     <string name="smart_clipboard_clear">ತೆರವುಗೊಳಿಸಿ</string>
     <string name="smart_clipboard_missing_file">ಫೈಲ್ ಕಾಣೆಯಾಗಿದೆ</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಮರೆಮಾಡಿ</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ಮೂಲಕ ಆಟ ನಡೆಯುತ್ತಿರುವಾಗ ಸೈಡ್‌ಬಾರ್ ಸ್ಲೈಡರ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರೆಮಾಡಿ</string>
 </resources>

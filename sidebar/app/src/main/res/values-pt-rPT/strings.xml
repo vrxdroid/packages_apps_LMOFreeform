@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Limpar área de transferência</string>
     <string name="smart_clipboard_clear_message">Tem certeza de que deseja limpar o histórico da área de transferência não fixado?</string>
     <string name="smart_clipboard_missing_file">Ficheiro ausente</string>
+    <string name="sidebar_hide_on_gamespace_title">Esconder quando o Espaço de jogo estiver ativo</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ocultar automaticamente o controle deslizante de barra lateral quando um jogo estiver em execução com o Espaço de jogo</string>
 </resources>

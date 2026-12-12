@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"ሙሉ ማያ"</string>
     <string name="freeform_minimize">"አሳንስ"</string>
     <string name="freeform_close">ዝጋ</string>
+    <string name="freeform_bubble">የተቀነሰ መተግበሪያ</string>
 </resources>

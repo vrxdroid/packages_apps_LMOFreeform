@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">清除剪貼簿</string>
     <string name="smart_clipboard_clear_message">確定要清除未置頂的剪貼簿歷史記錄嗎？</string>
     <string name="smart_clipboard_missing_file">檔案缺失</string>
+    <string name="sidebar_hide_on_gamespace_title">遊戲空間啟動時隱藏</string>
+    <string name="sidebar_hide_on_gamespace_summary">當使用「遊戲空間」執行遊戲時，自動隱藏側邊欄滑塊</string>
 </resources>

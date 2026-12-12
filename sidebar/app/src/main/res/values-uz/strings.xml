@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Haqiqatan ham tozalanmagan clipboard tarixini tozalamoqchimisiz?</string>
     <string name="smart_clipboard_clear">Tozalash</string>
     <string name="smart_clipboard_missing_file">Fayl topilmadi</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace faol bo‘lganda yashirish</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace bilan o‘yin ishlaganda yon panel tutqichini avtomatik yashirish</string>
 </resources>

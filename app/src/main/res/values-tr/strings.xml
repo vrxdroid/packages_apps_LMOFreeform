@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Tam Ekran"</string>
     <string name="freeform_minimize">"Küçült"</string>
     <string name="freeform_close">Kapat</string>
+    <string name="freeform_bubble">Küçültülmüş uygulama</string>
 </resources>

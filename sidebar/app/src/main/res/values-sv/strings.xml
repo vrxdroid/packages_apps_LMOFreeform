@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Vill du verkligen rensa urklippshistoriken som inte är fastnålad?</string>
     <string name="smart_clipboard_clear">Rensa</string>
     <string name="smart_clipboard_missing_file">Filen saknas</string>
+    <string name="sidebar_hide_on_gamespace_title">Dölj när GameSpace är aktivt</string>
+    <string name="sidebar_hide_on_gamespace_summary">Dölj automatiskt sidofältets reglage när ett spel körs med GameSpace</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Opravdu chcete vymazat nepřipnutou historii schránky?</string>
     <string name="smart_clipboard_clear">Vymazat</string>
     <string name="smart_clipboard_missing_file">Soubor chybí</string>
+    <string name="sidebar_hide_on_gamespace_title">Skrýt při aktivním GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automaticky skrýt posuvník postranního panelu, když běží hra s GameSpace</string>
 </resources>

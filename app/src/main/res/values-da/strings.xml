@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Fuld skærm"</string>
     <string name="freeform_minimize">"Minimer"</string>
     <string name="freeform_close">Luk</string>
+    <string name="freeform_bubble">Minimeret app</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Kosongkan Papan Klip</string>
     <string name="smart_clipboard_clear_message">Yakin ingin menghapus riwayat papan klip yang tidak disematkan?</string>
     <string name="smart_clipboard_missing_file">File tidak ditemukan</string>
+    <string name="sidebar_hide_on_gamespace_title">Sembunyikan ketika GameSpace aktif</string>
+    <string name="sidebar_hide_on_gamespace_summary">Sembunyikan bilah sisi otomatis ketika permainan berjalan dengan GameSpace</string>
 </resources>

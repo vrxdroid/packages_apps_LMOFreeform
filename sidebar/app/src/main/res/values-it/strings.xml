@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Sei sicuro di voler cancellare la cronologia degli appunti non fissati?</string>
     <string name="smart_clipboard_clear">Cancella</string>
     <string name="smart_clipboard_missing_file">File mancante</string>
+    <string name="sidebar_hide_on_gamespace_title">Nascondi quando GameSpace è attivo</string>
+    <string name="sidebar_hide_on_gamespace_summary">Nascondi automaticamente il cursore della barra laterale quando un gioco è in esecuzione con GameSpace</string>
 </resources>

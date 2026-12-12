@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Ar tikrai norite išvalyti neprisegtą iškarpinės istoriją?</string>
     <string name="smart_clipboard_clear">Išvalyti</string>
     <string name="smart_clipboard_missing_file">Failas nerastas</string>
+    <string name="sidebar_hide_on_gamespace_title">Slėpti, kai aktyvus GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automatiškai slėpti šoninės juostos slankiklį, kai žaidimas veikia su GameSpace</string>
 </resources>

@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Полноэкранный режим"</string>
     <string name="freeform_minimize">"Свернуть"</string>
     <string name="freeform_close">Закрыть</string>
+    <string name="freeform_bubble">Свёрнутое приложение</string>
 </resources>

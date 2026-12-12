@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Täisekraan"</string>
     <string name="freeform_minimize">"Minimeeri"</string>
     <string name="freeform_close">Sulge</string>
+    <string name="freeform_bubble">Minimeeritud rakendus</string>
 </resources>

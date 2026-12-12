@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Je i sigurt që dëshiron të pastrosh historikun e kujtesës së pafiksuar?</string>
     <string name="smart_clipboard_clear">Pastro</string>
     <string name="smart_clipboard_missing_file">Skedari mungon</string>
+    <string name="sidebar_hide_on_gamespace_title">Fshih kur GameSpace është aktiv</string>
+    <string name="sidebar_hide_on_gamespace_summary">Fshih automatikisht rrëshqitësin anësor kur një lojë po ekzekutohet me GameSpace</string>
 </resources>

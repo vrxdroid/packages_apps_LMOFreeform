@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">අමුණා නැති පසුරු පුවරු ඉතිහාසය මකා දැමීමට ඔබට විශ්වාසද?</string>
     <string name="smart_clipboard_clear">හිස් කරන්න</string>
     <string name="smart_clipboard_missing_file">ගොනුව නැත</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace සක්‍රිය විට සඟවන්න</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace සමඟ ක්‍රීඩාවක් ධාවනය වන විට පාර්ශ්ව තීරු ස්ලයිඩරය ස්වයංක්‍රීයව සඟවන්න</string>
 </resources>

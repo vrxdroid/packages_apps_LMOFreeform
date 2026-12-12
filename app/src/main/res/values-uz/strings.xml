@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Butun ekran"</string>
     <string name="freeform_minimize">"Kichraytirish"</string>
     <string name="freeform_close">Yopish</string>
+    <string name="freeform_bubble">Kichraytirilgan ilova</string>
 </resources>

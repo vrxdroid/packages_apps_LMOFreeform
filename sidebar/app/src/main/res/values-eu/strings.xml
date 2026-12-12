@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Ziur zaude finkatu gabeko arbel-historia garbitu nahi duzula?</string>
     <string name="smart_clipboard_clear">Garbitu</string>
     <string name="smart_clipboard_missing_file">Fitxategia falta da</string>
+    <string name="sidebar_hide_on_gamespace_title">Ezkutatu GameSpace aktibo dagoenean</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ezkutatu automatikoki alboko graduatzailea GameSpace-rekin joko bat martxan dagoenean</string>
 </resources>

@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">کیا آپ واقعی غیر پن شدہ کلپ بورڈ تاریخ صاف کرنا چاہتے ہیں؟</string>
     <string name="smart_clipboard_clear">صاف کریں</string>
     <string name="smart_clipboard_missing_file">فائل موجود نہیں</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace فعال ہونے پر چھپائیں</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace کے ساتھ گیم چلنے پر سائیڈبار سلائیڈر خودکار طور پر چھپ جائے گا</string>
 </resources>

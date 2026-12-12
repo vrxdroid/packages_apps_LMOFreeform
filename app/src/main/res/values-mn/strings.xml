@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"Бүтэн дэлгэц"</string>
     <string name="freeform_minimize">"Багасгах"</string>
     <string name="freeform_close">Хаах</string>
+    <string name="freeform_bubble">Багасгасан апп</string>
 </resources>

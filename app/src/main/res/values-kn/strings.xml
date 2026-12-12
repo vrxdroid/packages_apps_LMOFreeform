@@ -4,4 +4,5 @@
     <string name="freeform_fullscreen">"ಫುಲ್‌ಸ್ಕ್ರೀನ್"</string>
     <string name="freeform_minimize">"ಕುಗ್ಗಿಸಿ"</string>
     <string name="freeform_close">ಮುಚ್ಚಿ</string>
+    <string name="freeform_bubble">ಕನಿಷ್ಠಗೊಳಿಸಿದ ಆ್ಯಪ್</string>
 </resources>

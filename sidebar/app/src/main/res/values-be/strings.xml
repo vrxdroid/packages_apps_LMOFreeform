@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Вы ўпэўнены, што хочаце ачысціць незамацаваную гісторыю буфера абмену?</string>
     <string name="smart_clipboard_clear">Ачысціць</string>
     <string name="smart_clipboard_missing_file">Файл адсутнічае</string>
+    <string name="sidebar_hide_on_gamespace_title">Хаваць, калі актыўны GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Аўтаматычна хаваць бакавы паўзунок, калі ў GameSpace запушчана гульня</string>
 </resources>

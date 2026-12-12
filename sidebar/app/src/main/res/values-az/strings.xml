@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Bərkidilməmiş bufer tarixçəsini təmizləmək istədiyinizə əminsiniz?</string>
     <string name="smart_clipboard_clear">Təmizlə</string>
     <string name="smart_clipboard_missing_file">Fayl yoxdur</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace aktiv olduqda gizlət</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ilə oyun işləyəndə yan panel sürüşdürücüsünü avtomatik gizlət</string>
 </resources>

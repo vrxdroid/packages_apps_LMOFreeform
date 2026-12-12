@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Ertu viss um að þú viljir hreinsa feril klippiborðs sem ekki er festur?</string>
     <string name="smart_clipboard_clear">Hreinsa</string>
     <string name="smart_clipboard_missing_file">Skrá vantar</string>
+    <string name="sidebar_hide_on_gamespace_title">Fela þegar GameSpace er virkt</string>
+    <string name="sidebar_hide_on_gamespace_summary">Felur hliðarstikuna sjálfkrafa þegar leikur er í gangi með GameSpace</string>
 </resources>

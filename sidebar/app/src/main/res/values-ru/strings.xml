@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Очистить буфер обмена</string>
     <string name="smart_clipboard_clear_message">Очистить историю буфера обмена без закреплённых элементов?</string>
     <string name="smart_clipboard_missing_file">Файл отсутствует</string>
+    <string name="sidebar_hide_on_gamespace_title">Скрывать, когда GameSpace активен</string>
+    <string name="sidebar_hide_on_gamespace_summary">Автоматически скрывать полосу вызова, когда игра запущена с GameSpace</string>
 </resources>

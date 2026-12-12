@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">क्या आप वाकई बिना पिन वाला क्लिपबोर्ड इतिहास साफ़ करना चाहते हैं?</string>
     <string name="smart_clipboard_clear">साफ़ करें</string>
     <string name="smart_clipboard_missing_file">फ़ाइल नहीं मिली</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace सक्रिय होने पर छिपाएं</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace के साथ गेम चलने पर साइडबार स्लाइडर अपने आप छिपाएं</string>
 </resources>

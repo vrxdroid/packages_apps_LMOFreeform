@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">คุณแน่ใจหรือไม่ว่าต้องการล้างประวัติคลิปบอร์ดที่ไม่ได้ปักหมุด?</string>
     <string name="smart_clipboard_clear">ล้าง</string>
     <string name="smart_clipboard_missing_file">ไม่พบไฟล์</string>
+    <string name="sidebar_hide_on_gamespace_title">ซ่อนเมื่อ GameSpace ทำงาน</string>
+    <string name="sidebar_hide_on_gamespace_summary">ซ่อนแถบเลื่อนด้านข้างโดยอัตโนมัติเมื่อเปิดเกมด้วย GameSpace</string>
 </resources>

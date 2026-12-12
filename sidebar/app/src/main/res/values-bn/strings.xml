@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">আপনি কি নিশ্চিত যে পিন না করা ক্লিপবোর্ড ইতিহাস মুছতে চান?</string>
     <string name="smart_clipboard_clear">মুছুন</string>
     <string name="smart_clipboard_missing_file">ফাইল পাওয়া যায়নি</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace সক্রিয় থাকলে লুকান</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace দিয়ে গেম চললে সাইডবার স্লাইডার স্বয়ংক্রিয়ভাবে লুকান</string>
 </resources>

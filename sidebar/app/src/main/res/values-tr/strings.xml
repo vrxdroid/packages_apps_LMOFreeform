@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_title">Panoyu temizle</string>
     <string name="smart_clipboard_clear_message">Sabitlenmemiş pano geçmişini temizlemek istediğinizden emin misiniz?</string>
     <string name="smart_clipboard_missing_file">Dosya eksik</string>
+    <string name="sidebar_hide_on_gamespace_title">Oyun alanı etkinken gizle</string>
+    <string name="sidebar_hide_on_gamespace_summary">Bir oyun, oyun alanıyla çalışırken kenar çubuğu kaydırıcısını otomatik olarak gizle</string>
 </resources>

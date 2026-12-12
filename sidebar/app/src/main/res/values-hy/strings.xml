@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Համոզվա՞ծ եք, որ ցանկանում եք մաքրել չամրացված clipboard-ի պատմությունը</string>
     <string name="smart_clipboard_clear">Մաքրել</string>
     <string name="smart_clipboard_missing_file">Ֆայլը բացակայում է</string>
+    <string name="sidebar_hide_on_gamespace_title">Թաքցնել, երբ GameSpace-ն ակտիվ է</string>
+    <string name="sidebar_hide_on_gamespace_summary">Ավտոմատ թաքցնել կողային սլայդերը, երբ խաղը աշխատում է GameSpace-ով</string>
 </resources>

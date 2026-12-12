@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">Бекітілмеген буфер тарихын тазалағыңыз келетініне сенімдісіз бе?</string>
     <string name="smart_clipboard_clear">Тазарту</string>
     <string name="smart_clipboard_missing_file">Файл табылмады</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace белсенді кезде жасыру</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace арқылы ойын іске қосылғанда бүйірлік жолақ сырғытпасын автоматты түрде жасыру</string>
 </resources>

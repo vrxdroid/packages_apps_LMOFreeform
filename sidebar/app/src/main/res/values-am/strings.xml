@@ -41,4 +41,6 @@
     <string name="smart_clipboard_clear_message">ያልተሰኩ የቅንጥብ ሰሌዳ ታሪክን ለማጽዳት እርግጠኛ ነህ?</string>
     <string name="smart_clipboard_clear">አጽዳ</string>
     <string name="smart_clipboard_missing_file">ፋይሉ ጠፍቷል</string>
+    <string name="sidebar_hide_on_gamespace_title">GameSpace ሲነቃ ደብቅ</string>
+    <string name="sidebar_hide_on_gamespace_summary">GameSpace ጨዋታ ሲሰራ የጎን አሞሌውን ተንሸራታች በራስ-ሰር ይደብቀው</string>
 </resources>
